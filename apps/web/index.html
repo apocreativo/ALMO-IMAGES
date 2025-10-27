@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>AL&MO Creador de imágenes</title>
+    <meta name="theme-color" content="#111" />
+    <style>
+      :root { --maxW: 440px; }
+      body{margin:0;font-family:system-ui,Segoe UI,Roboto,Inter,Arial;background:#0e0e0e;color:#eee;}
+      .shell{max-width:var(--maxW);margin:0 auto;padding:12px;display:flex;flex-direction:column;gap:12px}
+      header h1{font-size:18px;margin:0}
+      .panel{background:#161616;border:1px solid #2a2a2a;border-radius:12px;padding:12px}
+      textarea{width:100%;min-height:100px;border-radius:10px;border:1px solid #333;background:#141414;color:#eaeaea;padding:10px;resize:vertical}
+      .styles{display:flex;flex-wrap:wrap;gap:8px}
+      .styles button{flex:1;min-width:30%;border-radius:999px;border:1px solid #3a3a3a;background:#1a1a1a;color:#ddd;padding:8px;cursor:pointer}
+      .styles button.active{outline:2px solid #6ee7ff}
+      .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+      .row input[type="file"]{flex:1}
+      .actions{display:flex;gap:8px}
+      .actions button{flex:1;padding:12px;border-radius:10px;border:1px solid #3a3a3a;background:#1f1f1f;color:#fff;cursor:pointer}
+      .gallery{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+      .card{position:relative;background:#0b0b0b;border:1px solid #2a2a2a;border-radius:10px;overflow:hidden;aspect-ratio:9/16}
+      .card img{width:100%;height:100%;object-fit:cover}
+      .card .ops{position:absolute;bottom:6px;left:6px;right:6px;display:flex;gap:6px}
+      .card .ops button{flex:1;font-size:12px;padding:6px;border-radius:8px;border:1px solid #444;background:#161616;color:#eee}
+      footer{opacity:0.7;font-size:12px;text-align:center;padding:10px}
+    </style>
+  </head>
+  <body>
+    <div id="root" class="shell"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

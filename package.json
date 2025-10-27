@@ -1,0 +1,16 @@
+{
+  "name": "almo-creador-imagenes",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/web",
+    "apps/api"
+  ],
+  "scripts": {
+    "build:web": "cd apps/web && npm run build",
+    "build:api": "echo \"API build not required\"",
+    "build": "npm run build:web && npm run build:api",
+    "dev:web": "cd apps/web && npm run dev",
+    "dev:api": "cd apps/api && node index.js"
+  }
+}
